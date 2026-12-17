@@ -1,0 +1,7 @@
+# Passwords hashes, customer data and sales must not be uploaded
+data/*.csv
+data/*.json
+data/*.tmp
+__pycache__/
+*.pyc
+.venv/

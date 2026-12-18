@@ -7,7 +7,7 @@ class SalesReport:
     FILENAME = "sales.json"
 
     def __init__(self, handler, shop):
-        """Remember where the data is and which shop to report on."""
+        """Remember where the data is and which shop to update to."""
         self.handler = handler
         self.shop = shop
 
@@ -20,7 +20,7 @@ class SalesReport:
         return dict(sorted(totals.items(), key=lambda item: -item[1]))
 
     def per_day(self):
-        """Return the sales amount per day (date of the rental)."""
+        """Return the sales amount per day."""
         totals = {}
         for rental in self.shop.rentals:
             day = rental.start_date.isoformat()
@@ -43,7 +43,7 @@ class SalesReport:
         }
 
     def build(self):
-        """Return the whole report as a dictionary."""
+        """Return the  report as a dictionary."""
         settings = self.shop.settings
         return {
             "business": settings.get("business_name"),

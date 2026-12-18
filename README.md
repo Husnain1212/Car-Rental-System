@@ -1,11 +1,11 @@
-## Car Rental Buisness
+ Car Rental Buisness
 
 A small menu-driven Python program for a daily car rental business.
 Customers have a short menu, the admin can run the business: sales report
 saved as sales.json and a Setup menu. Data is saved in CSV and JSON
 files.
 
-## Run
+Run
 
 cd car-rental-daily
 python main.py  
@@ -18,12 +18,12 @@ Menus
 | User | Options |
 | Customer | 1 Rent a car - only free cars, price and total, confirms
 
-2 My rentals` - only their own rentals |
+2 My rentals only their own rentals |
 | Admin | 1 Rent a car for a customer sees every car and who has it
 
-2 Sales report` - totals on screen and saves data/sales.json  
+2 Sales report  - totals on screen and saves data/sales.json  
 
-##### **USER BASED ACCESS**
+ USER BASED ACCESS
 
 Administrator username: admin   Password:123456
 
@@ -40,7 +40,7 @@ Setup menu (for admin) : show settings, business name, currency,
 max days per rental, long-rental discount, add a car, change a car price,
 car in / out of service, remove a car.
 
-## Car Rental rules
+Car Rental rules
 
 * Cars are rented by the day, starting today. A car is free again by itself
 when the rental days are over.
@@ -50,7 +50,7 @@ when the rental days are over.
 * A car cannot be removed while it is rented.
 * Passwords have at least 6 characters.
 
-## sales.json (admin)
+ sales.json (admin)
 
 Sales report:
 json
@@ -80,7 +80,7 @@ json
 
 
 
-`rented\_by` details this shows whether the customer or the admin made the rental.
+rented\_by details this shows whether the customer or the admin made the rental.
 
 
 
@@ -94,7 +94,7 @@ rental\_id,car\_id,car\_name,username,customer\_name,days,daily\_rate,total,star
 
 
 
-## Structure
+Structure
 
 main.py                # menus and user input
 car.py             # Car menu

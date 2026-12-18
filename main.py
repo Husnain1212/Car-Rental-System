@@ -24,12 +24,12 @@ def read_float(prompt):
 
 
 def ask_yes(prompt):
-    """Ask a yes/no question; return True for yes."""
+    """Ask a yes/no question; bring back True for yes."""
     return input(prompt + " (yes/no): ").strip().lower() in ("yes", "y")
 
 
 def read_new_password():
-    """Ask for a new password twice and return it."""
+    """Ask for a new password two times and return it."""
     password = getpass("Password (min 6 characters): ")
     if getpass("Repeat password: ") != password:
         raise ValueError("The passwords do not match.")
@@ -62,7 +62,7 @@ def finish_rental(app, customer, rented_by):
     print("Done!", rental)
 
 
-# - customer menu -
+# - renter menu -
 def rent_as_customer(app, user):
     """The customer picks a free car and rents it for themselves."""
     cars = app.shop.available_cars()
@@ -75,7 +75,7 @@ def rent_as_customer(app, user):
 
 
 def my_rentals(app, user):
-    """Show the rentals of the logged-in customer."""
+    """Show the rentals of the signed-in customer."""
     rentals = app.shop.rentals_of(user.username)
     if not rentals:
         print("You have no rentals yet.")
@@ -120,7 +120,7 @@ def change_discount(app):
 
 
 def add_car(app):
-    """Add a new car to the fleet."""
+    """Add a new car to the stock."""
     brand = input("Brand: ")
     model = input("Model: ")
     price = read_float("Price per day: ")
@@ -250,7 +250,7 @@ def register(app):
 
 
 def login(app):
-    """Ask for username and password (3 tries); return the user or None."""
+    """Ask for username and password (3 tries) return the user or None."""
     for _ in range(3):
         username = input("Username: ")
         try:
